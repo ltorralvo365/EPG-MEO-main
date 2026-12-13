@@ -24,8 +24,8 @@ try:
 except ImportError:
     ZoneInfo = None
 
-NR_DAYS_PAST = 7
-NR_DAYS_FUTURE = 7
+NR_DAYS_PAST = 6
+NR_DAYS_FUTURE = 6
 REQUEST_TIMEOUT = 20
 OUTPUT_GZ = 'epg_meogo.xml.gz'
 BASE_URL = 'https://www.meo.pt'
